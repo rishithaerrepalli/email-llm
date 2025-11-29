@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "sender": "manager@company.com",
+    "subject": "Sprint planning meeting request",
+    "body": "Hi, can we schedule a 30-minute sprint planning meeting for next Monday at 10 AM? Please confirm and share a brief agenda.",
+    "timestamp": "2025-11-25T09:30:00Z"
+  },
+  {
+    "id": "2",
+    "sender": "hr@company.com",
+    "subject": "Mandatory compliance training",
+    "body": "All employees must complete the new security and compliance training by Friday. Please log into the LMS and finish the modules.",
+    "timestamp": "2025-11-24T15:00:00Z"
+  },
+  {
+    "id": "3",
+    "sender": "newsletter@techupdates.com",
+    "subject": "Your weekly technology newsletter",
+    "body": "Welcome to this week's edition of TechUpdates! In this issue, we cover AI trends, cloud best practices, and productivity tools.",
+    "timestamp": "2025-11-23T08:00:00Z"
+  },
+  {
+    "id": "4",
+    "sender": "noreply@randompromo.com",
+    "subject": "You won a free vacation!!!",
+    "body": "Click here now to claim your FREE dream vacation. This is not a scam. Limited time offer!!!",
+    "timestamp": "2025-11-22T12:45:00Z"
+  },
+  {
+    "id": "5",
+    "sender": "teammate@company.com",
+    "subject": "Project X status update",
+    "body": "Quick update on Project X: we completed the API integration and still need your review on the documentation by Wednesday.",
+    "timestamp": "2025-11-21T11:15:00Z"
+  },
+  {
+    "id": "6",
+    "sender": "support@saas-tool.com",
+    "subject": "Invoice for your subscription",
+    "body": "Your monthly invoice is attached. Please review and let us know if you have any questions.",
+    "timestamp": "2025-11-20T10:05:00Z"
+  },
+  {
+    "id": "7",
+    "sender": "friend@example.com",
+    "subject": "Catch up this weekend?",
+    "body": "Hey! Are you free this weekend to catch up over coffee? Let me know what time works for you.",
+    "timestamp": "2025-11-19T18:20:00Z"
+  },
+  {
+    "id": "8",
+    "sender": "product@company.com",
+    "subject": "User feedback on new feature",
+    "body": "We received several user reports about a bug in the new feature. Can you help investigate and share findings by end of day tomorrow?",
+    "timestamp": "2025-11-18T14:10:00Z"
+  },
+  {
+    "id": "9",
+    "sender": "events@meetup.com",
+    "subject": "Upcoming AI/ML meetup in your area",
+    "body": "Join us for an AI/ML meetup next Thursday. Talks on generative models, MLOps, and real-world case studies.",
+    "timestamp": "2025-11-17T09:00:00Z"
+  },
+  {
+    "id": "10",
+    "sender": "admin@university.edu",
+    "subject": "Assignment submission reminder",
+    "body": "This is a reminder to submit your final project report by Sunday midnight via the student portal.",
+    "timestamp": "2025-11-16T16:40:00Z"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "categorization": "Categorize emails into one of the following labels: Important, Newsletter, Spam, To-Do.\n- Important: Emails from managers, clients, HR, or time-sensitive messages.\n- Newsletter: Regular updates, marketing, or newsletters.\n- Spam: Obvious spam, scams, or irrelevant marketing.\n- To-Do: Emails that include a direct request requiring user action.\n\nRespond with ONLY the single category label.",
+  "action_item": "Extract tasks from the email. Respond strictly in JSON as a list of objects:\n[{{\"task\": \"...\", \"deadline\": \"...\"}}]\n\n- The 'task' field should be a short description of what the user must do.\n- The 'deadline' field should be a date string if explicitly mentioned, otherwise null.\n- If there are no tasks, respond with [].",
+  "auto_reply": "You write polite, concise professional emails.\n- If an email is a meeting request, draft a polite reply asking for an agenda and proposing 2\u20133 time slots.\n- If it is a request for information, acknowledge the request and provide a clear next step.\n- Always be respectful and avoid making commitments the user did not specify.\n- Do not say that you are an AI; write as if you are the user.",
+  "summary": "Summarize the email in 3 bullet points:\n1) Main purpose of the email\n2) Actions required from the user (if any)\n3) Any important dates, times, or deadlines."
+}
