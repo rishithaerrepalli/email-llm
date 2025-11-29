@@ -243,22 +243,4 @@ At the bottom of the **Email Agent** tab:
 
 ---
 
-## 9. Demo Video (How to Record)
 
-When you’re ready to record your 5–10 minute demo:
-
-1. Start screen recording.
-2. Show:
-   - App startup (`streamlit run app.py`).
-   - The **Prompt Brain** panel (editing and saving prompts).
-   - Clicking **“🔄 Ingest / Reprocess Inbox”**.
-   - The **Inbox** tab showing categories and action items.
-   - The **Email Agent** tab:
-     - Summarizing an email.
-     - Extracting tasks.
-     - Drafting a reply and saving as a draft.
-     - Asking a general inbox query like “Show me all urgent emails”.
-   - The **Drafts** tab where you edit and update drafts.
-3. Stop and save the video file as your demo.
-
-That’s it! This project satisfies the assignment’s functional, architectural, and UX requirements while showcasing a clear prompt-driven design using Gemini.
